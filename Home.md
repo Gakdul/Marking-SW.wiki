@@ -13,5 +13,12 @@ Welcome to the Marking-SW wiki!
 | col1 text | col2 text |
 | col1 text | col2 text |
 
+![immage](https://github.com/Gakdul/Marking-SW/blob/main/Image20240305111604.jpg)
+
+
+![Fig. 1](https://github.com/Gakdul/Marking-SW/blob/main/Image20240305111604.jpg)
+
+
+[gchiumento@sisma.com](mailto:gchiumento@sisma.com)
 
 
