@@ -1,7 +1,7 @@
 
 # Table of Contents
-1. [My Topic Title1](#titolo-liv1)
-2. [My topic Title2](#titolo-liv2)
+1. [Questo è il titolo del primo capitolo](#titolo-liv1)
+2. [My topic Title2](questo-è-il-titolo-del-primo-paragrafo)
 3. [My topic Title3](#titolo-liv3)
 
 
@@ -11,8 +11,8 @@
 
 
 
-# Titolo liv.1
-## Titolo liv.2
+# Questo è il titolo del primo capitolo
+## Questo è il titolo del primo paragrafo
 ### Titolo liv.3
 
 | col1 | col2 | col3 |
